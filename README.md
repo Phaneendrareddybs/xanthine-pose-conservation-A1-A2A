@@ -496,5 +496,6 @@ AlphaFold-versus-crystal backbone RMSDs that appear in
 `results/receptor_map.json` (A₁ 1.24 Å over 273 Cα, A₂ₐ 0.47 Å over 285 Cα)
 are a by-product of transferring box centres between structures, **not** an H1
 analysis. Don't present them as one.
-#   x a n t h i n e - p o s e - c o n s e r v a t i o n - A 1 - A 2 A  
+#   x a n t h i n e - p o s e - c o n s e r v a t i o n - A 1 - A 2 A 
+ 
  
