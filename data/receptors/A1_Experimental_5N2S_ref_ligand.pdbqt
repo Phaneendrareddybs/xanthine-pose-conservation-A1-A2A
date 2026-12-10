@@ -1,0 +1,60 @@
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     103.945 129.204  46.199  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     105.016 128.427  45.721  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     105.697 129.465  47.675  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     104.924 127.597  44.451  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     103.639 127.685  43.765  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     102.510 128.472  44.224  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     101.481 128.503  43.625  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     102.707 129.239  45.474  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     106.072 128.598  46.643  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     104.385 129.838  47.409  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     105.794 126.936  44.026  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     103.842 130.443  47.964  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     106.603 129.910  48.910  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     107.636 128.586  50.875  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     106.338 129.255  50.339  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     106.094 130.464  51.193  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001     107.297 131.451  50.750  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     106.837 131.512  49.285  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     108.710 130.812  50.796  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     108.165 129.727  48.764  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     108.683 129.424  50.215  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     101.763 131.548  46.329  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     101.474 130.060  45.915  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     100.507 132.414  46.705  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     100.095 132.086  48.010  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001      99.868 131.144  48.050  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     103.437 126.848  42.433  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     104.458 127.119  41.275  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     105.381 126.105  39.062  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     104.125 126.367  39.949  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7

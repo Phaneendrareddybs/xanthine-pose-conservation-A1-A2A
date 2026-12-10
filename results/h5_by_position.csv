@@ -1,0 +1,5 @@
+ligand,free_position,n_donors,runs,hbonds_max,hbonds_mean,runs_with_hbond,closest
+theobromine,N1,1,3,2,0.67,1,3.3
+theophylline,N7,1,3,1,0.67,2,2.98
+paraxanthine,N3,1,3,1,0.33,1,2.82
+caffeine,none,0,3,0,0.0,0,3.7

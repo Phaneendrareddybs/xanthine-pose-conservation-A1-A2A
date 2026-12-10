@@ -1,0 +1,46 @@
+{
+  "A1_AlphaFold": {
+    "receptor": "A1",
+    "source": "alphafold",
+    "box_center": [
+      5.558,
+      0.052,
+      -10.861
+    ],
+    "box_center_origin": "transferred from A1_Experimental_5N2S (273 CA, backbone RMSD 1.24 A)",
+    "superposition_rmsd": 1.238,
+    "n_aligned": 273
+  },
+  "A1_Experimental_5N2S": {
+    "receptor": "A1",
+    "source": "xray",
+    "box_center": [
+      104.778,
+      129.202,
+      46.429
+    ],
+    "box_center_origin": "co-crystallised ligand centroid"
+  },
+  "A2A_AlphaFold": {
+    "receptor": "A2A",
+    "source": "alphafold",
+    "box_center": [
+      6.547,
+      1.195,
+      -10.293
+    ],
+    "box_center_origin": "transferred from A2A_Experimental_5MZP (285 CA, backbone RMSD 0.47 A)",
+    "superposition_rmsd": 0.469,
+    "n_aligned": 285
+  },
+  "A2A_Experimental_5MZP": {
+    "receptor": "A2A",
+    "source": "xray",
+    "box_center": [
+      -21.538,
+      6.206,
+      17.534
+    ],
+    "box_center_origin": "co-crystallised ligand centroid"
+  }
+}

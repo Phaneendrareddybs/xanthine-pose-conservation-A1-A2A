@@ -1,0 +1,234 @@
+MODEL 1
+REMARK VINA RESULT:    -5.496      0.000      0.000
+REMARK INTER + INTRA:          -5.496
+REMARK INTER:                  -5.496
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       4.674   1.449 -14.419  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       4.841   1.588 -12.987  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       3.837   2.238 -12.259  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       2.812   2.704 -12.760  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       4.016   2.360 -10.895  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       5.145   1.850 -10.325  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       6.139   1.210 -11.014  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       7.138   0.815 -10.157  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       6.741   1.215  -8.966  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       5.528   1.853  -9.020  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       4.815   2.410  -7.900  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       6.027   1.041 -12.450  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       6.882   0.478 -13.132  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       3.290   2.829 -10.371  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.464      1.886      3.455
+REMARK INTER + INTRA:          -5.464
+REMARK INTER:                  -5.464
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       6.988   0.074 -15.801  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       6.841   0.356 -14.388  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       7.907   0.048 -13.532  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       8.969  -0.452 -13.906  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       7.746   0.325 -12.190  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       6.575   0.877 -11.760  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       5.521   1.188 -12.576  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       4.492   1.729 -11.844  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       4.931   1.742 -10.600  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       6.199   1.230 -10.502  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       6.967   1.101  -9.291  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       5.610   0.928 -14.000  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       4.702   1.181 -14.790  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       8.516   0.102 -11.574  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.403      1.855      3.784
+REMARK INTER + INTRA:          -5.403
+REMARK INTER:                  -5.403
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       7.634   0.817  -8.788  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       6.598   1.186  -9.730  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       5.469   1.861  -9.249  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       5.299   2.166  -8.067  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       4.494   2.203 -10.164  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       4.668   1.874 -11.476  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       5.761   1.214 -11.970  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       5.637   1.032 -13.326  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       4.479   1.579 -13.638  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       3.851   2.106 -12.539  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       2.575   2.772 -12.532  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       6.831   0.820 -11.074  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       7.840   0.226 -11.449  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       3.680   2.692  -9.815  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.367      1.967      3.742
+REMARK INTER + INTRA:          -5.367
+REMARK INTER:                  -5.367
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       4.531   2.079  -8.784  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       5.172   1.662 -10.014  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       4.457   1.784 -11.213  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       3.310   2.225 -11.290  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       5.087   1.380 -12.373  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       6.357   0.889 -12.304  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       7.076   0.760 -11.147  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       8.318   0.236 -11.410  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       8.339   0.053 -12.716  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       7.162   0.438 -13.304  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       6.858   0.370 -14.709  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       6.486   1.163  -9.884  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       7.073   1.075  -8.807  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       4.569   1.469 -13.237  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.341      1.804      4.588
+REMARK INTER + INTRA:          -5.341
+REMARK INTER:                  -5.341
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       7.449   1.161  -8.375  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       6.725   1.163  -9.629  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       7.377   0.693 -10.777  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       8.536   0.273 -10.788  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       6.669   0.703 -11.961  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       5.386   1.165 -11.965  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       4.727   1.629 -10.859  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       3.452   2.019 -11.189  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       3.352   1.789 -12.484  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       4.509   1.267 -13.000  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       4.733   0.903 -14.375  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       5.401   1.650  -9.574  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       4.871   2.054  -8.541  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       7.141   0.363 -12.788  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.338      0.819      2.696
+REMARK INTER + INTRA:          -5.338
+REMARK INTER:                  -5.338
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       4.677   1.161 -14.407  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       5.151   1.220 -13.040  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       6.465   0.816 -12.772  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       7.251   0.411 -13.631  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       6.897   0.879 -11.463  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       6.040   1.326 -10.501  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       4.752   1.726 -10.737  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       4.151   2.119  -9.566  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       5.074   1.954  -8.638  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       6.244   1.471  -9.164  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       7.446   1.181  -8.426  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       4.222   1.690 -12.086  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       3.076   2.034 -12.370  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       7.846   0.588 -11.272  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.320      1.789      4.545
+REMARK INTER + INTRA:          -5.320
+REMARK INTER:                  -5.320
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       4.304   1.941  -9.168  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       4.938   1.558 -10.413  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       6.294   1.210 -10.390  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       6.989   1.207  -9.372  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       6.879   0.848 -11.587  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       6.124   0.846 -12.722  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       4.798   1.181 -12.770  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       4.325   1.079 -14.056  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       5.361   0.684 -14.769  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       6.483   0.529 -13.996  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       7.779   0.111 -14.461  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       4.109   1.572 -11.556  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       2.920   1.887 -11.526  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       7.858   0.596 -11.568  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.314      1.775      2.078
+REMARK INTER + INTRA:          -5.314
+REMARK INTER:                  -5.314
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       7.331   0.085 -15.077  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       6.969   0.433 -13.719  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       5.735   1.059 -13.499  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       4.931   1.333 -14.391  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       5.408   1.383 -12.197  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       6.288   1.085 -11.197  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       7.498   0.476 -11.387  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       8.146   0.315 -10.187  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       7.328   0.825  -9.288  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       6.179   1.308  -9.860  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       5.083   1.927  -9.162  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       7.915   0.102 -12.725  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       8.988  -0.447 -12.968  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       4.517   1.833 -12.040  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.294      1.758      3.119
+REMARK INTER + INTRA:          -5.294
+REMARK INTER:                  -5.294
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (PAR)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   PAR A   1       2.894   2.597 -12.177  1.00  0.00     0.159 C 
+ATOM      2 N1   PAR A   1       4.205   1.987 -12.099  1.00  0.00    -0.262 N 
+ATOM      3 C2   PAR A   1       4.842   1.621 -13.292  1.00  0.00     0.329 C 
+ATOM      4 O1   PAR A   1       4.356   1.786 -14.412  1.00  0.00    -0.248 OA
+ATOM      5 N2   PAR A   1       6.090   1.041 -13.195  1.00  0.00    -0.291 N 
+ATOM      6 C3   PAR A   1       6.642   0.851 -11.962  1.00  0.00     0.147 A 
+ATOM      7 C4   PAR A   1       6.040   1.199 -10.783  1.00  0.00     0.171 A 
+ATOM      8 N3   PAR A   1       6.849   0.880  -9.720  1.00  0.00    -0.229 NA
+ATOM      9 C5   PAR A   1       7.926   0.345 -10.262  1.00  0.00     0.201 A 
+ATOM     10 N4   PAR A   1       7.843   0.306 -11.630  1.00  0.00    -0.320 NA
+ATOM     11 C6   PAR A   1       8.845  -0.213 -12.523  1.00  0.00     0.153 C 
+ATOM     12 C7   PAR A   1       4.727   1.815 -10.798  1.00  0.00     0.284 C 
+ATOM     13 O2   PAR A   1       4.128   2.152  -9.778  1.00  0.00    -0.267 OA
+ATOM     14 H1   PAR A   1       6.549   0.779 -14.057  1.00  0.00     0.173 HD
+ENDROOT
+TORSDOF 0
+ENDMDL

@@ -1,0 +1,5 @@
+# Everything in requirements.txt, plus what steps 01 to 05 need.
+# Install locally with:  pip install -r requirements-pipeline.txt
+-r requirements.txt
+scipy>=1.11,<2      # 05_affinity_h5.py
+rdkit>=2024.3.1     # 01_prepare_ligands.py (building ligands from SMILES)

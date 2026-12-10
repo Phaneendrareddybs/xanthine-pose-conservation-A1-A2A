@@ -1,0 +1,603 @@
+MODEL 1
+REMARK VINA RESULT:    -8.591      0.000      0.000
+REMARK INTER + INTRA:         -12.432
+REMARK INTER:                 -11.750
+REMARK INTRA:                  -0.683
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     102.219 131.326  47.488  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     102.559 130.278  46.613  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     104.325 130.595  48.076  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     101.626 129.791  45.516  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     100.358 130.509  45.439  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001      99.968 131.593  46.321  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001      98.916 132.141  46.215  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     100.950 131.984  47.357  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     103.847 129.844  46.996  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     103.323 131.507  48.386  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     101.875 128.920  44.772  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     103.365 132.173  49.110  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     105.733 130.413  48.802  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     106.399 129.354  51.064  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     105.823 130.627  50.379  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     106.878 131.688  50.488  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001     108.023 131.144  49.483  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     107.100 131.183  48.255  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     108.455 129.674  49.727  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     106.461 129.022  48.630  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     107.253 128.801  49.968  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     100.082 132.737  49.730  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     100.484 133.144  48.267  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001      99.680 133.918  50.686  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001      99.353 135.047  49.912  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001      99.542 135.852  50.419  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001      99.310 130.071  44.332  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001      98.043 129.299  44.836  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001      97.138 127.863  46.811  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001      98.354 128.192  45.891  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.398      2.714      7.975
+REMARK INTER + INTRA:         -12.166
+REMARK INTER:                 -11.376
+REMARK INTRA:                  -0.790
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     102.573 131.625  49.125  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     101.464 132.402  49.507  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     100.890 131.220  47.601  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     101.480 133.307  50.729  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     102.743 133.311  51.460  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     103.908 132.524  51.100  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     104.914 132.564  51.737  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     103.782 131.675  49.895  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     100.447 132.133  48.565  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     102.198 130.900  47.944  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     100.575 133.965  51.079  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     102.777 130.274  47.453  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     100.041 130.659  46.373  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001      98.208 128.844  46.210  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001      99.741 129.096  46.290  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     100.304 128.744  44.945  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001      99.726 129.927  44.005  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     100.431 131.036  44.802  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001      98.193 130.145  44.108  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001      98.601 131.269  46.151  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001      97.746 130.100  45.544  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     105.896 131.393  48.343  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     105.052 130.861  49.558  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     107.229 130.619  48.040  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     107.007 129.714  46.985  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001     107.837 129.263  46.766  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     102.860 134.216  52.756  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     103.043 135.755  52.521  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     103.190 136.483  50.026  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     103.975 136.105  51.320  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.392      2.693      3.926
+REMARK INTER + INTRA:         -12.158
+REMARK INTER:                 -11.655
+REMARK INTRA:                  -0.503
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     103.521 129.782  46.510  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     104.555 128.982  45.990  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     105.371 130.090  47.851  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     104.374 128.106  44.761  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     103.045 128.174  44.162  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     101.952 128.983  44.668  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     100.884 128.996  44.140  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     102.236 129.795  45.871  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     105.672 129.183  46.830  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     104.045 130.459  47.662  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     105.212 127.425  44.303  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     103.542 131.087  48.230  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     106.361 130.577  49.003  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     108.688 129.747  49.762  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     107.157 129.487  49.851  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     106.745 129.823  51.253  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001     106.907 131.433  51.286  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     105.875 131.656  50.170  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     108.283 131.956  50.797  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     107.522 131.564  48.590  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     108.715 131.227  49.553  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     100.945 132.092  45.777  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     101.038 130.638  46.365  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001      99.689 132.931  46.212  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     100.028 133.726  47.322  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001     100.578 133.212  47.933  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     102.750 127.288  42.880  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     103.497 127.694  41.563  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     104.856 125.961  40.175  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     103.460 126.599  40.452  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.383      1.756      4.148
+REMARK INTER + INTRA:         -12.146
+REMARK INTER:                 -11.571
+REMARK INTRA:                  -0.575
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     102.564 129.967  45.940  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     101.915 130.566  47.035  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     104.132 130.227  47.610  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     100.442 130.938  47.011  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001      99.757 130.611  45.765  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     100.389 129.996  44.613  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001      99.781 129.755  43.617  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     101.828 129.678  44.742  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     102.895 130.720  48.040  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     103.935 129.766  46.314  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001      99.870 131.441  47.903  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     104.628 129.364  45.742  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     105.488 130.222  48.449  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     106.152 129.088  50.675  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     105.415 130.301  50.040  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     106.253 131.512  50.328  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001     107.552 131.265  49.396  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     106.736 131.260  48.093  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     108.217 129.874  49.565  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     106.463 128.996  48.240  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     107.173 128.791  49.625  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     102.570 127.457  43.530  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     102.448 129.023  43.487  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     103.128 126.774  42.229  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     104.260 127.483  41.786  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001     104.541 128.106  42.474  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001      98.217 130.969  45.634  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001      97.240 129.769  45.384  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001      97.838 127.620  46.726  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001      96.959 128.906  46.653  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.380      1.057      1.813
+REMARK INTER + INTRA:         -12.142
+REMARK INTER:                 -11.403
+REMARK INTRA:                  -0.739
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     102.729 131.394  48.365  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     103.157 130.508  47.360  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     104.823 130.636  48.962  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     102.308 130.176  46.143  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     101.021 130.863  46.101  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     100.542 131.782  47.116  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001      99.478 132.312  47.032  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     101.447 132.030  48.260  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     104.436 130.053  47.750  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     103.773 131.459  49.348  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     102.631 129.441  45.289  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     103.748 132.003  50.168  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     106.193 130.379  49.737  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     108.616 130.016  48.913  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     107.237 129.333  49.138  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     107.411 128.379  50.283  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001     107.603 129.378  51.541  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     106.221 130.026  51.361  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     108.688 130.469  51.343  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     107.119 131.630  50.004  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     108.587 131.074  49.968  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     100.180 132.360  50.549  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     100.887 133.017  49.309  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001      99.676 133.351  51.659  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001      99.713 134.665  51.155  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001      98.838 135.072  51.250  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     100.055 130.578  44.876  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001      99.044 129.393  45.044  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001      96.716 129.423  46.208  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001      97.546 129.820  44.949  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -8.217      2.642      6.285
+REMARK INTER + INTRA:         -11.917
+REMARK INTER:                 -11.340
+REMARK INTRA:                  -0.577
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     103.280 130.552  47.376  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     101.985 130.427  46.840  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     101.883 131.889  48.632  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     101.676 129.545  45.641  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     102.830 128.831  45.104  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     104.180 128.933  45.625  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     105.086 128.329  45.143  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     104.370 129.822  46.792  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     101.152 131.258  47.620  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     103.197 131.461  48.483  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     100.611 129.421  45.166  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     103.953 131.738  49.049  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     101.309 132.906  49.717  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001      99.111 134.261  49.840  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     100.538 134.211  49.223  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     101.328 135.305  49.879  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001     101.497 134.752  51.391  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     102.259 133.493  50.948  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     100.174 134.313  52.072  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     100.299 132.329  50.786  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001      99.326 133.516  51.118  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     106.039 129.443  48.798  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     105.825 129.891  47.307  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     107.525 129.436  49.308  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     108.383 129.732  48.232  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001     107.865 130.092  47.496  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     102.615 127.891  43.845  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     103.117 128.442  42.466  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     103.156 126.528  40.702  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     103.991 127.431  41.661  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -8.171      2.491      7.288
+REMARK INTER + INTRA:         -11.853
+REMARK INTER:                 -11.012
+REMARK INTRA:                  -0.841
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     102.673 131.470  49.263  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     103.626 130.905  48.396  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     101.556 130.790  47.364  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     105.102 130.815  48.745  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     105.445 131.352  50.058  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     104.495 131.944  50.981  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     104.832 132.371  52.041  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     103.084 131.984  50.539  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     102.920 130.502  47.240  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     101.399 131.391  48.608  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     105.923 130.354  48.046  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     100.547 131.712  48.980  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     100.427 130.494  46.278  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001      98.229 129.136  46.379  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001      99.774 129.041  46.217  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     100.032 128.645  44.793  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001      99.599 129.974  43.979  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     100.648 130.858  44.671  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001      98.189 130.518  44.328  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001      99.144 131.416  46.299  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001      97.966 130.496  45.816  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     101.134 131.628  52.278  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     102.116 132.623  51.561  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     100.200 132.255  53.375  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001      98.951 131.607  53.342  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001      98.519 131.693  54.206  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     106.963 131.314  50.515  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     107.391 130.109  51.422  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     106.830 127.795  50.369  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     107.924 128.877  50.627  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -8.124      3.487      8.297
+REMARK INTER + INTRA:         -11.788
+REMARK INTER:                 -11.090
+REMARK INTRA:                  -0.699
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     104.580 131.357  49.629  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     103.621 132.310  50.019  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     102.844 131.244  48.116  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     103.796 133.197  51.240  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     105.046 132.988  51.964  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     106.060 132.017  51.597  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     107.061 131.885  52.228  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     105.785 131.202  50.393  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     102.567 132.217  49.083  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     104.081 130.707  48.451  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     103.017 133.998  51.596  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     104.544 129.993  47.956  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     101.905 130.836  46.893  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     102.023 131.352  44.363  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     101.608 131.911  45.754  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001     100.109 131.966  45.765  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001      99.704 130.399  45.795  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     100.414 130.143  47.134  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001     100.384 129.533  44.703  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     102.339 129.581  46.037  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     101.842 129.884  44.579  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     106.855 128.835  50.848  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     106.898 130.186  50.047  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     107.934 127.765  50.450  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     108.918 128.377  49.652  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001     108.496 128.808  48.893  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     105.322 133.859  53.260  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     106.169 135.162  53.060  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     104.156 136.726  53.588  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     105.330 136.400  52.614  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -8.112      2.830      7.481
+REMARK INTER + INTRA:         -11.772
+REMARK INTER:                 -11.062
+REMARK INTRA:                  -0.710
+REMARK UNBOUND:                -0.577
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A1_Experimental_5N2S_ref_ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_1  and  C11_22
+REMARK    2  A    between atoms: C16_4  and  C18_5
+REMARK    3  A    between atoms: C01_13  and  C02_14
+REMARK    4  A    between atoms: C02_14  and  C03_15
+REMARK    5  A    between atoms: C03_15  and  C04_16
+REMARK    6  A    between atoms: C04_16  and  N05_17
+REMARK    7  A    between atoms: N08_20  and  C09_21
+REMARK    8  A    between atoms: C11_22  and  O12_23
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 8K8 A2001     103.451 131.713  50.063  0.00  0.00    +0.175 A 
+ATOM      2  C14 8K8 A2001     104.374 130.836  49.465  0.00  0.00    +0.173 A 
+ATOM      3  C16 8K8 A2001     102.546 131.023  48.058  0.00  0.00    +0.140 A 
+ATOM      4  C27 8K8 A2001     105.704 130.480  50.111  0.00  0.00    +0.285 A 
+ATOM      5  N05 8K8 A2001     105.935 131.114  51.405  0.00  0.00    -0.247 N 
+ATOM      6  C06 8K8 A2001     105.011 132.025  52.054  0.00  0.00    +0.339 A 
+ATOM      7  O07 8K8 A2001     105.254 132.518  53.111  0.00  0.00    -0.246 OA
+ATOM      8  N08 8K8 A2001     103.748 132.305  51.337  0.00  0.00    -0.242 N 
+ATOM      9  N15 8K8 A2001     103.801 130.433  48.239  0.00  0.00    -0.223 NA
+ATOM     10  N17 8K8 A2001     102.327 131.818  49.177  0.00  0.00    -0.211 N 
+ATOM     11  O28 8K8 A2001     106.497 129.757  49.640  0.00  0.00    -0.265 OA
+ATOM     12  H   8K8 A2001     101.525 132.366  49.338  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3  13
+ATOM     13  C18 8K8 A2001     101.582 130.825  46.803  0.00  0.00    +0.052 C 
+ATOM     14  C21 8K8 A2001     101.759 131.583  44.338  0.00  0.00    +0.000 C 
+ATOM     15  C22 8K8 A2001     101.387 132.032  45.780  0.00  0.00    +0.007 C 
+ATOM     16  C23 8K8 A2001      99.898 132.218  45.801  0.00  0.00    +0.000 C 
+ATOM     17  C24 8K8 A2001      99.356 130.699  45.674  0.00  0.00    +0.000 C 
+ATOM     18  C25 8K8 A2001     100.034 130.246  46.977  0.00  0.00    +0.007 C 
+ATOM     19  C26 8K8 A2001      99.963 129.890  44.497  0.00  0.00    +0.000 C 
+ATOM     20  C19 8K8 A2001     101.907 129.630  45.823  0.00  0.00    +0.007 C 
+ATOM     21  C20 8K8 A2001     101.447 130.122  44.404  0.00  0.00    +0.000 C 
+ENDBRANCH   3  13
+BRANCH   8  23
+ATOM     22  C10 8K8 A2001     102.938 134.792  51.673  0.00  0.00    +0.028 C 
+ATOM     23  C09 8K8 A2001     102.801 133.279  52.075  0.00  0.00    +0.084 C 
+BRANCH  22  24
+ATOM     24  C11 8K8 A2001     101.928 135.780  52.360  0.00  0.00    +0.210 C 
+BRANCH  24  25
+ATOM     25  O12 8K8 A2001     101.305 136.564  51.372  0.00  0.00    -0.215 OA
+ATOM     26  H   8K8 A2001     101.673 136.340  50.503  0.00  0.00    +0.000 HD
+ENDBRANCH  24  25
+ENDBRANCH  22  24
+ENDBRANCH   8  23
+BRANCH   5  27
+ATOM     27  C04 8K8 A2001     107.298 130.816  52.157  0.00  0.00    +0.114 C 
+BRANCH  27  28
+ATOM     28  C03 8K8 A2001     108.395 131.934  52.088  0.00  0.00    +0.025 C 
+BRANCH  28  30
+ATOM     29  C01 8K8 A2001     109.607 130.794  50.086  0.00  0.00    +0.000 C 
+ATOM     30  C02 8K8 A2001     109.023 132.117  50.672  0.00  0.00    +0.002 C 
+ENDBRANCH  28  30
+ENDBRANCH  27  28
+ENDBRANCH   5  27
+TORSDOF 7
+ENDMDL

@@ -1,0 +1,7 @@
+# What the Streamlit app needs. This is the file Streamlit Community Cloud
+# installs, so keep it to the app's own dependencies - rdkit and scipy are
+# only needed to RE-RUN the pipeline, and are in requirements-pipeline.txt.
+streamlit>=1.40,<2
+pandas>=2.0,<3
+numpy>=1.26,<3
+plotly>=5.20,<7

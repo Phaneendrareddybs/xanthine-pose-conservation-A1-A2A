@@ -1,0 +1,234 @@
+MODEL 1
+REMARK VINA RESULT:    -5.468      0.000      0.000
+REMARK INTER + INTRA:          -5.468
+REMARK INTER:                  -5.468
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       4.474   1.966 -10.061  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       5.107   1.493 -11.275  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       4.357   1.495 -12.454  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       3.192   1.869 -12.549  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       5.088   1.010 -13.566  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       4.723   0.855 -14.871  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       5.815   0.346 -15.525  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       6.837   0.174 -14.710  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       6.378   0.589 -13.497  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       7.077   0.605 -12.315  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       8.455   0.148 -12.278  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       6.449   1.065 -11.156  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       7.031   1.102 -10.067  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       3.820   1.074 -15.271  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.353      1.705      3.662
+REMARK INTER + INTRA:          -5.353
+REMARK INTER:                  -5.353
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       4.657   1.421 -14.416  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       5.098   1.406 -13.035  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       4.247   1.942 -12.066  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       3.142   2.428 -12.286  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       4.793   1.868 -10.761  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       4.286   2.273  -9.561  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       5.229   1.964  -8.614  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       6.290   1.393  -9.149  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       6.011   1.337 -10.481  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       6.815   0.822 -11.467  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       8.112   0.261 -11.131  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       6.372   0.845 -12.791  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       7.054   0.395 -13.717  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       3.390   2.716  -9.407  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.353      1.669      3.416
+REMARK INTER + INTRA:          -5.353
+REMARK INTER:                  -5.353
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       2.893   2.360 -12.170  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       4.230   1.833 -11.984  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       4.738   1.766 -10.684  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       4.139   2.119  -9.673  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       6.050   1.235 -10.638  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       6.881   1.009  -9.580  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       8.037   0.482 -10.097  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       7.978   0.366 -11.409  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       6.742   0.835 -11.737  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       6.203   0.920 -12.996  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       6.971   0.482 -14.148  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       4.913   1.430 -13.154  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       4.379   1.528 -14.264  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       6.678   1.197  -8.608  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.351      1.638      4.538
+REMARK INTER + INTRA:          -5.351
+REMARK INTER:                  -5.351
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       7.121   0.222 -14.705  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       6.499   0.676 -13.478  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       7.203   0.515 -12.282  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       8.320   0.016 -12.182  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       6.488   0.997 -11.159  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       6.822   1.025  -9.836  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       5.765   1.600  -9.178  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       4.795   1.932 -10.006  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       5.251   1.555 -11.233  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       4.595   1.693 -12.432  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       3.274   2.294 -12.474  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       5.213   1.249 -13.603  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       4.669   1.349 -14.707  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       7.682   0.684  -9.429  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.318      1.380      3.299
+REMARK INTER + INTRA:          -5.318
+REMARK INTER:                  -5.318
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       4.403   2.070  -8.932  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       5.159   1.630 -10.088  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       6.455   1.148  -9.883  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       7.013   1.063  -8.794  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       7.085   0.751 -11.088  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       8.327   0.235 -11.313  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       8.426   0.029 -12.665  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       7.324   0.384 -13.296  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       6.496   0.830 -12.310  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       5.220   1.312 -12.464  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       4.622   1.382 -13.785  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       4.508   1.731 -11.338  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       3.357   2.172 -11.419  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       9.033   0.046 -10.614  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.300      1.878      3.185
+REMARK INTER + INTRA:          -5.300
+REMARK INTER:                  -5.300
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       8.370   0.445  -9.545  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       7.312   0.771 -10.481  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       6.152   1.369  -9.983  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       5.951   1.648  -8.805  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       5.199   1.636 -10.996  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       3.960   2.202 -10.924  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       3.464   2.221 -12.202  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       4.315   1.702 -13.065  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       5.389   1.341 -12.309  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       6.546   0.752 -12.753  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       6.715   0.452 -14.164  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       7.553   0.446 -11.835  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       8.614  -0.084 -12.181  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       3.503   2.540 -10.087  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.281      1.770      4.163
+REMARK INTER + INTRA:          -5.281
+REMARK INTER:                  -5.281
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       4.638   1.440 -14.168  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       5.245   1.338 -12.856  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       6.540   0.822 -12.767  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       7.217   0.443 -13.718  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       7.017   0.775 -11.434  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       8.211   0.346 -10.931  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       8.148   0.520  -9.573  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       6.992   1.030  -9.198  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       6.296   1.185 -10.358  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       5.025   1.686 -10.493  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       4.283   2.116  -9.321  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       4.458   1.776 -11.767  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       3.320   2.219 -11.946  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       8.986  -0.028 -11.464  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.265      1.450      3.021
+REMARK INTER + INTRA:          -5.265
+REMARK INTER:                  -5.265
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       6.882   1.196  -9.164  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       6.219   1.191 -10.453  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       6.958   0.798 -11.572  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       8.134   0.451 -11.556  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       6.197   0.837 -12.767  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       6.544   0.534 -14.051  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       5.427   0.746 -14.817  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       4.407   1.162 -14.092  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       4.894   1.215 -12.821  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       4.207   1.594 -11.694  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       2.814   1.992 -11.789  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       4.864   1.592 -10.461  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       4.295   1.923  -9.416  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       7.450   0.217 -14.368  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.204      1.622      3.610
+REMARK INTER + INTRA:          -5.204
+REMARK INTER:                  -5.204
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (THE)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   THE A   1       6.881   0.435 -14.475  1.00  0.00     0.159 C 
+ATOM      2 N1   THE A   1       6.597   0.712 -13.080  1.00  0.00    -0.261 N 
+ATOM      3 C2   THE A   1       5.339   1.225 -12.753  1.00  0.00     0.281 C 
+ATOM      4 O1   THE A   1       4.442   1.462 -13.555  1.00  0.00    -0.267 OA
+ATOM      5 C3   THE A   1       5.189   1.452 -11.363  1.00  0.00     0.149 A 
+ATOM      6 N2   THE A   1       4.132   1.936 -10.650  1.00  0.00    -0.339 NA
+ATOM      7 C4   THE A   1       4.520   1.952  -9.335  1.00  0.00     0.199 A 
+ATOM      8 N3   THE A   1       5.753   1.509  -9.184  1.00  0.00    -0.219 NA
+ATOM      9 C5   THE A   1       6.161   1.200 -10.447  1.00  0.00     0.167 A 
+ATOM     10 N4   THE A   1       7.383   0.696 -10.815  1.00  0.00    -0.279 N 
+ATOM     11 C6   THE A   1       8.398   0.439  -9.809  1.00  0.00     0.157 C 
+ATOM     12 C7   THE A   1       7.636   0.436 -12.164  1.00  0.00     0.332 C 
+ATOM     13 O2   THE A   1       8.718  -0.018 -12.550  1.00  0.00    -0.247 OA
+ATOM     14 H1   THE A   1       3.238   2.226 -11.026  1.00  0.00     0.168 HD
+ENDROOT
+TORSDOF 0
+ENDMDL

@@ -1,0 +1,18 @@
+# Light research-report theme. Streamlit otherwise follows the operating
+# system, which flipped this dashboard to dark on some machines.
+[theme]
+base = "light"
+primaryColor = "#1565C0"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F9"
+textColor = "#1A2238"
+font = "sans serif"
+
+[server]
+headless = true
+# serves this repo's static/ folder at /app/static/ - that is how the 3D
+# component iframes reach the bundled copy of 3Dmol.js
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false

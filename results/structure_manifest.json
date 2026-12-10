@@ -1,0 +1,178 @@
+[
+  {
+    "file": "A1_AlphaFold.pdb",
+    "title": "ALPHAFOLD MONOMER V2.0 PREDICTION FOR ADENOSINE RECEPTOR A1 (P30542)",
+    "resolution": null,
+    "chains": {
+      "A": 326
+    },
+    "hetero": {},
+    "stem": "A1_AlphaFold",
+    "cocrystal_ligand": null,
+    "box_center": null,
+    "chain_used": "A",
+    "n_protein_atoms": 2574,
+    "clean_pdb": "data/receptors/A1_AlphaFold_clean.pdb",
+    "numbering": "canonical (AlphaFold model)",
+    "matched_model": "A1_AlphaFold",
+    "receptor": "A1",
+    "assignment_reason": "residue 270 is THR",
+    "is_model": true
+  },
+  {
+    "file": "A1_Experimental_5N2S.pdb",
+    "title": "CRYSTAL STRUCTURE OF STABILIZED A1 RECEPTOR IN COMPLEX WITH PSB36 AT 3.3A RESOLUTION",
+    "resolution": 3.3,
+    "chains": {
+      "A": 383
+    },
+    "hetero": {
+      "8K8/A2001": 28
+    },
+    "stem": "A1_Experimental_5N2S",
+    "cocrystal_ligand": {
+      "resname": "8K8",
+      "chain": "A",
+      "resseq": "2001",
+      "n_atoms": 28,
+      "altlocs": [],
+      "alternate_conformations": false
+    },
+    "box_center": [
+      104.778,
+      129.202,
+      46.429
+    ],
+    "ref_ligand_pdb": "data/receptors/A1_Experimental_5N2S_ref_ligand.pdb",
+    "chain_used": "A",
+    "n_protein_atoms": 2188,
+    "clean_pdb": "data/receptors/A1_Experimental_5N2S_clean.pdb",
+    "numbering": "renumbered to canonical",
+    "matched_model": "A1_AlphaFold",
+    "renumbering": [
+      {
+        "block": [
+          1111,
+          1316
+        ],
+        "offset": -1105,
+        "identity": 0.981
+      },
+      {
+        "block": [
+          1327,
+          1400
+        ],
+        "offset": -1105,
+        "identity": 0.959
+      }
+    ],
+    "dropped_blocks": [
+      {
+        "block": [
+          1002,
+          1104
+        ],
+        "best_identity": 0.146,
+        "reason": "below identity threshold - fusion partner or tag"
+      }
+    ],
+    "receptor": "A1",
+    "assignment_reason": "residue 270 is THR",
+    "is_model": false
+  },
+  {
+    "file": "A2A_AlphaFold.pdb",
+    "title": "ALPHAFOLD MONOMER V2.0 PREDICTION FOR ADENOSINE RECEPTOR A2A (P29274)",
+    "resolution": null,
+    "chains": {
+      "A": 412
+    },
+    "hetero": {},
+    "stem": "A2A_AlphaFold",
+    "cocrystal_ligand": null,
+    "box_center": null,
+    "chain_used": "A",
+    "n_protein_atoms": 3145,
+    "clean_pdb": "data/receptors/A2A_AlphaFold_clean.pdb",
+    "numbering": "canonical (AlphaFold model)",
+    "matched_model": "A2A_AlphaFold",
+    "receptor": "A2A",
+    "assignment_reason": "residue 270 is MET",
+    "is_model": true
+  },
+  {
+    "file": "A2A_Experimental_5MZP.pdb",
+    "title": "CRYSTAL STRUCTURE OF STABILIZED A2A ADENOSINE RECEPTOR A2AR-STAR2-BRIL IN COMPLEX WITH CAFFEINE AT 2.1A RESOLUTION",
+    "resolution": 2.1,
+    "chains": {
+      "A": 389
+    },
+    "hetero": {
+      "CFF/A2401": 28,
+      "TAR/A2431": 10
+    },
+    "stem": "A2A_Experimental_5MZP",
+    "cocrystal_ligand": {
+      "resname": "CFF",
+      "chain": "A",
+      "resseq": "2401",
+      "n_atoms": 14,
+      "altlocs": [
+        "A",
+        "B"
+      ],
+      "alternate_conformations": true
+    },
+    "box_center": [
+      -21.538,
+      6.206,
+      17.534
+    ],
+    "ref_ligand_pdb": "data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb",
+    "chain_used": "A",
+    "n_protein_atoms": 2280,
+    "clean_pdb": "data/receptors/A2A_Experimental_5MZP_clean.pdb",
+    "numbering": "renumbered to canonical",
+    "matched_model": "A2A_AlphaFold",
+    "renumbering": [
+      {
+        "block": [
+          0,
+          208
+        ],
+        "offset": 0,
+        "identity": 0.962
+      },
+      {
+        "block": [
+          219,
+          305
+        ],
+        "offset": 0,
+        "identity": 0.966
+      }
+    ],
+    "dropped_blocks": [
+      {
+        "block": [
+          1001,
+          1042
+        ],
+        "best_identity": 0.19,
+        "reason": "below identity threshold - fusion partner or tag"
+      },
+      {
+        "block": [
+          1056,
+          1106
+        ],
+        "best_identity": 0.176,
+        "reason": "below identity threshold - fusion partner or tag"
+      }
+    ],
+    "receptor": "A2A",
+    "assignment_reason": "residue 270 is MET",
+    "is_model": false
+  }
+]

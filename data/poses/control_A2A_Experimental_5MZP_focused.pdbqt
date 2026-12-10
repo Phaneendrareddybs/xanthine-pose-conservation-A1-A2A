@@ -1,0 +1,288 @@
+MODEL 1
+REMARK VINA RESULT:    -5.893      0.000      0.000
+REMARK INTER + INTRA:          -5.893
+REMARK INTER:                  -5.893
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -20.513   6.430  17.677  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -20.523   5.150  18.290  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -19.366   7.268  17.797  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -21.630   6.870  16.956  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -21.676   4.303  18.169  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -19.555   4.766  18.916  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -21.679   3.020  18.787  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -22.841   4.755  17.419  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -22.844   5.981  16.827  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -24.042   4.152  17.159  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -21.610   7.968  16.436  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -24.056   6.134  16.198  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -24.784   5.004  16.407  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -24.497   7.266  15.452  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.830      1.723      3.720
+REMARK INTER + INTRA:          -5.830
+REMARK INTER:                  -5.830
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -23.656   6.030  16.451  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -23.420   4.736  16.985  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -24.895   6.320  15.810  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -22.671   7.021  16.554  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -22.173   4.441  17.633  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -24.272   3.876  16.897  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -21.943   3.141  18.166  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -21.145   5.468  17.746  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -21.359   6.713  17.237  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -19.896   5.444  18.305  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -22.885   8.125  16.093  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -20.234   7.461  17.485  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -19.342   6.673  18.143  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -20.014   8.823  17.128  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.783      1.750      4.109
+REMARK INTER + INTRA:          -5.783
+REMARK INTER:                  -5.783
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -22.014   4.558  17.826  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -23.214   4.898  17.148  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -21.873   3.272  18.422  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -20.969   5.488  17.910  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -23.358   6.193  16.545  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -24.120   4.093  17.073  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -24.565   6.527  15.866  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -22.274   7.164  16.628  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -21.119   6.851  17.276  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -22.162   8.441  16.148  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -19.947   5.186  18.494  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -20.289   7.942  17.195  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -20.939   8.914  16.498  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -18.976   8.063  17.735  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.717      1.144      3.431
+REMARK INTER + INTRA:          -5.717
+REMARK INTER:                  -5.717
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -20.228   7.380  17.416  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -21.221   8.139  16.743  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -18.956   7.960  17.694  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -20.498   6.062  17.806  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -22.504   7.558  16.464  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -20.990   9.282  16.404  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -23.496   8.325  15.788  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -22.792   6.188  16.869  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -21.847   5.450  17.514  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -23.913   5.415  16.724  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -19.639   5.423  18.381  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -22.390   4.214  17.770  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -23.660   4.203  17.282  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -21.758   3.119  18.427  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.694      1.651      4.442
+REMARK INTER + INTRA:          -5.694
+REMARK INTER:                  -5.694
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -23.158   6.356  16.596  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -22.198   7.403  16.559  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -24.423   6.529  15.964  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -22.861   5.156  17.253  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -20.922   7.230  17.194  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -22.453   8.444  15.990  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -19.964   8.284  17.153  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -20.606   5.983  17.878  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -21.518   4.973  17.920  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -19.484   5.574  18.548  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -23.690   4.268  17.278  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -20.954   3.934  18.621  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -19.704   4.313  19.001  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -21.550   2.673  18.913  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.682      1.457      2.992
+REMARK INTER + INTRA:          -5.682
+REMARK INTER:                  -5.682
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -20.877   4.794  18.228  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -20.438   6.098  17.876  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -20.015   3.928  18.962  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -22.154   4.360  17.854  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -21.305   6.974  17.139  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -19.331   6.477  18.200  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -20.859   8.281  16.789  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -22.636   6.528  16.748  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -23.068   5.280  17.079  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -23.636   7.156  16.055  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -22.518   3.242  18.161  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -24.343   5.138  16.587  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -24.683   6.297  15.961  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -25.182   3.992  16.698  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.656      1.921      4.109
+REMARK INTER + INTRA:          -5.656
+REMARK INTER:                  -5.656
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -22.064   9.023  16.037  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -23.324   8.452  15.717  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -21.771  10.363  15.649  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -21.111   8.271  16.734  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -23.623   7.103  16.108  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -24.153   9.102  15.113  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -24.888   6.536  15.784  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -22.635   6.316  16.836  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -21.424   6.852  17.148  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -22.671   5.034  17.314  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -20.036   8.771  17.002  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -20.708   5.894  17.824  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -21.484   4.781  17.922  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -19.386   6.018  18.342  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.656      1.820      3.526
+REMARK INTER + INTRA:          -5.656
+REMARK INTER:                  -5.656
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -23.086   5.234  17.108  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -21.966   4.718  17.813  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -24.251   4.431  16.940  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -23.045   6.530  16.579  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -20.791   5.525  17.985  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -21.999   3.595  18.272  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -19.671   5.001  18.693  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -20.743   6.875  17.439  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -21.810   7.380  16.761  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -19.762   7.830  17.464  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -24.009   6.960  15.979  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -21.484   8.656  16.367  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -20.224   8.923  16.805  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -22.302   9.560  15.629  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.638      1.573      2.135
+REMARK INTER + INTRA:          -5.638
+REMARK INTER:                  -5.638
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = /home/claude/xanthine/scripts/../data/receptors/A2A_Experimental_5MZP_ref_ligand.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C10_3
+REMARK    2  A    between atoms: N3_5  and  C12_7
+REMARK    3  A    between atoms: N7_12  and  C14_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  CFF A2401     -20.899   8.424  16.810  0.00  0.00    -0.245 N 
+ATOM      2  C2  CFF A2401     -19.996   7.586  17.516  0.00  0.00    +0.335 A 
+ATOM      3  C10 CFF A2401     -20.517   9.754  16.470  0.00  0.00    +0.138 C 
+ATOM      4  C6  CFF A2401     -22.164   7.944  16.448  0.00  0.00    +0.283 A 
+ATOM      5  N3  CFF A2401     -20.378   6.245  17.858  0.00  0.00    -0.263 N 
+ATOM      6  O11 CFF A2401     -18.899   8.000  17.830  0.00  0.00    -0.246 OA
+ATOM      7  C12 CFF A2401     -19.467   5.409  18.567  0.00  0.00    +0.137 C 
+ATOM      8  C4  CFF A2401     -21.692   5.738  17.483  0.00  0.00    +0.170 A 
+ATOM      9  C5  CFF A2401     -22.567   6.532  16.807  0.00  0.00    +0.153 A 
+ATOM     10  N9  CFF A2401     -22.288   4.522  17.686  0.00  0.00    -0.206 NA
+ATOM     11  O13 CFF A2401     -22.928   8.670  15.844  0.00  0.00    -0.265 OA
+ATOM     12  N7  CFF A2401     -23.709   5.801  16.591  0.00  0.00    -0.302 N 
+ATOM     13  C8  CFF A2401     -23.527   4.566  17.134  0.00  0.00    +0.180 A 
+ATOM     14  C14 CFF A2401     -24.890   6.233  15.920  0.00  0.00    +0.132 C 
+ENDROOT
+TORSDOF 0
+ENDMDL

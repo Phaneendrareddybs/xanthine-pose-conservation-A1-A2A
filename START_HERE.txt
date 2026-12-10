@@ -1,0 +1,69 @@
+xanthine_h4_h5 - H4 and H5, ready to run on Windows
+===================================================
+
+1. The dashboard, two ways
+   ------------------------
+   a) Double-click  dashboard.html
+      Opens in your browser with every number already in it. No server, no
+      Python, nothing to install.
+
+   b) The same dashboard as a Streamlit app, which is the one to deploy:
+
+          pip install -r requirements.txt
+          run_app.bat
+
+      Same sections, same numbers, same 3D - but it reads results\ at run
+      time, so re-running the pipeline updates it with no code change. See
+      "Deploying to Streamlit Community Cloud" in README.md.
+
+   Either way the 3D views need an internet connection the first time, because
+   the 3D library (3Dmol.js) comes from a CDN; the receptor and ligand
+   coordinates themselves are in the files.
+
+2. Re-run the analysis
+   --------------------
+   Open Command Prompt in THIS folder, then:
+
+       pip install -r requirements.txt
+       run_h4_h5.bat
+
+   This runs 00 (repair) then 04 (H4 contacts) and 05 (H5 affinity) - the two
+   steps that produce the H4 and H5 answers. They need no Vina and no Open
+   Babel. For the 16 A sensitivity run:  run_h4_h5.bat primary
+
+3. Re-run the WHOLE pipeline, including docking
+   ---------------------------------------------
+       run_full_pipeline.bat
+
+   Steps 01 to 03 rebuild the structures and redo the docking. This package
+   ships what they produced, not what they need, so before it will run you must
+   put the four original downloads in data\receptors\raw\ and vina.exe in
+   scripts\. run_full_pipeline.bat checks for both and prints the download
+   links if either is missing.
+
+   IMPORTANT: do not point step 02 at the files already in data\receptors\.
+   The *_clean_original.pdb files there are pre-renumbering copies with their
+   ligands already stripped; step 02 used to pick them up when raw\ was empty,
+   which is what made 02b report "could not classify" for 5N2S. scripts\
+   00_repair.py fixes that and is run for you by both .bat files.
+
+4. The Streamlit app, if you want it
+   ----------------------------------
+       streamlit run app\streamlit_app.py
+
+   The teammates' "Whole project (H1-H5)" tab has been removed from this copy,
+   along with app\project.py and data\peer\. Only H4 and H5 are left.
+
+5. Read README.md
+   ----------------
+   Run order (and why 02 -> 02c -> 02b is not a typo), what every output column
+   means, how each decision rule is applied against the current numbers, the
+   validation gate, and the five caveats that must go in the Methods section.
+
+Current verdicts, focused (12 A) protocol:
+  H4 - fail to reject H0. All three contacts in 7 of 16 complexes.
+       H-bond to Asn 6.55 is the criterion that fails (9/16); the pi-stack
+       (12/16) and the Leu contact (15/16) are broadly conserved.
+  H5 - fail to reject H0 as stated. Methylation fixes donor capacity, but
+       theobromine is N7-methylated and is the best H-bonder in the set, and
+       the score spread (<0.40 kcal/mol) resolves nothing.

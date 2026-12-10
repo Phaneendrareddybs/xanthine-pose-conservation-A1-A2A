@@ -1,0 +1,234 @@
+MODEL 1
+REMARK VINA RESULT:    -5.835      0.000      0.000
+REMARK INTER + INTRA:          -5.835
+REMARK INTER:                  -5.835
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -19.358   7.591  17.578  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -20.537   6.753  17.482  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -21.639   7.244  16.775  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -21.680   8.340  16.225  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -22.729   6.331  16.754  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -22.695   5.113  17.360  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -23.861   4.429  17.194  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -24.617   5.239  16.480  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -23.969   6.410  16.187  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -24.502   7.510  15.427  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -21.587   4.674  18.044  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -21.593   3.368  18.676  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -20.464   5.498  18.122  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -19.443   5.152  18.725  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.814      1.677      4.028
+REMARK INTER + INTRA:          -5.814
+REMARK INTER:                  -5.814
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -21.746   3.166  18.495  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -21.860   4.484  17.899  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -20.787   5.368  18.047  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -19.749   5.108  18.647  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -21.020   6.622  17.421  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -22.168   6.923  16.753  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -22.145   8.186  16.244  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -20.971   8.664  16.606  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -20.251   7.747  17.324  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -18.933   7.940  17.872  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -23.195   6.018  16.635  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -24.402   6.379  15.914  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -23.063   4.756  17.216  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -23.957   3.907  17.140  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.792      1.724      3.595
+REMARK INTER + INTRA:          -5.792
+REMARK INTER:                  -5.792
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -24.839   6.353  15.781  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -23.577   6.089  16.445  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -22.640   7.125  16.514  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -22.810   8.249  16.051  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -21.448   6.743  17.187  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -21.247   5.500  17.705  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -20.027   5.386  18.299  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -19.474   6.573  18.142  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -20.303   7.432  17.471  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -20.015   8.802  17.131  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -22.200   4.514  17.612  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -21.946   3.202  18.177  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -23.407   4.791  16.968  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -24.296   3.940  16.856  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.716      1.750      4.424
+REMARK INTER + INTRA:          -5.716
+REMARK INTER:                  -5.716
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -24.935   6.302  15.960  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -23.606   6.232  16.536  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -23.238   5.060  17.205  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -23.964   4.079  17.339  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -21.917   5.115  17.723  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -21.102   6.196  17.581  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -19.888   6.000  18.165  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -19.961   4.785  18.672  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -21.178   4.207  18.427  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -21.592   2.890  18.838  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -21.509   7.327  16.914  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -20.609   8.458  16.785  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -22.792   7.372  16.367  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -23.207   8.363  15.759  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.681      1.611      3.455
+REMARK INTER + INTRA:          -5.681
+REMARK INTER:                  -5.681
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -24.124   4.504  16.912  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -22.850   5.127  17.213  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -22.624   6.425  16.746  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -23.432   7.081  16.096  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -21.342   6.922  17.105  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -20.436   6.204  17.825  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -19.286   6.902  18.037  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -19.489   8.059  17.439  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -20.728   8.117  16.858  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -21.273   9.231  16.125  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -20.706   4.930  18.263  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -19.712   4.200  19.028  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -21.939   4.351  17.961  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -22.231   3.209  18.330  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.671      1.446      1.938
+REMARK INTER + INTRA:          -5.671
+REMARK INTER:                  -5.671
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -20.738   9.625  16.418  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -21.084   8.263  16.775  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -22.341   7.781  16.398  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -23.179   8.433  15.780  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -22.559   6.438  16.805  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -21.638   5.705  17.490  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -22.086   4.449  17.762  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -23.296   4.412  17.238  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -23.626   5.600  16.644  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -24.867   5.903  15.979  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -20.414   6.224  17.838  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -19.461   5.409  18.569  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -20.104   7.537  17.483  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -19.019   8.052  17.773  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.670      1.055      3.358
+REMARK INTER + INTRA:          -5.670
+REMARK INTER:                  -5.670
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -18.922   8.005  17.818  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -20.204   7.414  17.485  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -20.441   6.092  17.873  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -19.637   5.391  18.481  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -21.729   5.630  17.490  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -22.629   6.398  16.816  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -23.787   5.726  16.567  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -23.593   4.533  17.093  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -22.354   4.428  17.667  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -21.818   3.267  18.329  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -22.349   7.694  16.456  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -23.337   8.478  15.738  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -21.109   8.242  16.788  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -20.807   9.401  16.487  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.649      1.714      3.872
+REMARK INTER + INTRA:          -5.649
+REMARK INTER:                  -5.649
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -21.842  10.217  15.656  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -22.106   8.853  16.073  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -21.101   8.169  16.763  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -20.004   8.642  17.044  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -21.481   6.845  17.115  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -22.694   6.309  16.809  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -22.812   5.028  17.255  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -21.658   4.777  17.840  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -20.815   5.855  17.780  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -19.481   5.924  18.318  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -23.651   7.023  16.128  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -24.931   6.414  15.821  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -23.374   8.334  15.737  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -24.198   9.019  15.123  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.624      1.436      3.012
+REMARK INTER + INTRA:          -5.624
+REMARK INTER:                  -5.624
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  rigid ligand written by pdbqt.py  (CAF)
+REMARK  14 atoms, TORSDOF 0
+ROOT
+ATOM      1 C1   CAF A   1     -19.911   4.103  19.024  1.00  0.00     0.159 C 
+ATOM      2 N1   CAF A   1     -20.814   4.931  18.248  1.00  0.00    -0.261 N 
+ATOM      3 C2   CAF A   1     -22.060   4.401  17.900  1.00  0.00     0.282 C 
+ATOM      4 O1   CAF A   1     -22.448   3.277  18.207  1.00  0.00    -0.267 OA
+ATOM      5 C3   CAF A   1     -22.850   5.307  17.143  1.00  0.00     0.152 A 
+ATOM      6 C4   CAF A   1     -22.431   6.555  16.796  1.00  0.00     0.167 A 
+ATOM      7 N2   CAF A   1     -23.370   7.225  16.072  1.00  0.00    -0.218 NA
+ATOM      8 C5   CAF A   1     -24.374   6.377  15.974  1.00  0.00     0.202 A 
+ATOM      9 N3   CAF A   1     -24.103   5.195  16.611  1.00  0.00    -0.328 NA
+ATOM     10 C6   CAF A   1     -24.979   4.055  16.699  1.00  0.00     0.151 C 
+ATOM     11 N4   CAF A   1     -21.195   7.032  17.163  1.00  0.00    -0.279 N 
+ATOM     12 C7   CAF A   1     -20.788   8.369  16.772  1.00  0.00     0.157 C 
+ATOM     13 C8   CAF A   1     -20.344   6.217  17.909  1.00  0.00     0.332 C 
+ATOM     14 O2   CAF A   1     -19.223   6.597  18.263  1.00  0.00    -0.247 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
