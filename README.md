@@ -195,11 +195,23 @@ and you will see it.
 Run it locally:
 
 ```bat
-pip install -r requirements.txt
-run_app.bat
+python -m pip install -r requirements.txt
+.\run_app.bat
 ```
 
-or `streamlit run streamlit_app.py`.
+or `python -m streamlit run streamlit_app.py`.
+
+**Use `python -m streamlit`, not a bare `streamlit`.** pip puts the
+`streamlit.exe` launcher in the `Scripts` folder of the Python install, which is
+often not on PATH — that is what produces
+
+```
+'streamlit' is not recognized as an internal or external command
+```
+
+Going through `python -m` always finds it, because `python` is already on PATH.
+`run_app.bat` now does that, and prints the install command if the module is
+missing. (In PowerShell, remember the leading `.\` on the batch file.)
 
 `dashboard.html` is still there and still works — it is the same thing as a
 single file you can double-click or email, with no Python at all.
@@ -242,6 +254,34 @@ One 3Dmol API note, since it cost a round trip: a model returned by
 `viewer.addModel()` has **no `addStyle`**. To add a style on top of one already
 set, use the third argument of `setStyle`: `model.setStyle(sel, style, true)`.
 `addStyle` exists on the *viewer*, not on the model.
+
+### Two Streamlit compatibility fixes (`app/compat.py`)
+
+Both live in one small module that each entry point imports.
+
+- **Tables with a blank number.** Streamlit serialises every table through
+  Arrow, and Arrow cannot hold a column that mixes numbers and text. Writing
+  wording such as `no on-site pose` into a float column therefore raised
+  `ArrowInvalid: Could not convert 'no on-site pose' with type str: tried to
+  convert to double` and blanked the whole page. The H5 on-site score table now
+  formats **every** cell to text through `compat.na_text`, so the column is one
+  type throughout and the wording still shows. A pandas `Styler` with `na_rep`
+  does *not* work here — Streamlit draws its own `None` for a null cell.
+  `compat.install_table_guard()` wraps `st.dataframe` and `st.table` as a safety
+  net: any column that still mixes types is rendered as text rather than
+  crashing. Run with `H4H5_TABLE_AUDIT=1` to print the name of any table the
+  guard has to step in for; as shipped, none do.
+- **`st.components.v1.html` is deprecated** and is removed after 2026-06-01;
+  `st.iframe` replaces it. `compat.embed_html` uses `st.iframe` where the
+  installed Streamlit has it and falls back to `components.html` where it does
+  not, so the app runs on both. `requirements.txt` asks for `streamlit>=1.49`,
+  which is the floor for `width="stretch"`.
+
+The same table also used to **drop a whole column** when no ligand reached the
+site in it — which under the 16 Å box hides the fact that A₁ / AlphaFold was run
+at all. It is now reindexed onto every ligand and every receptor/source that was
+run, so those four runs read `no on-site pose` instead of disappearing, and the
+caption names them.
 
 ### Deploying to Streamlit Community Cloud
 
@@ -496,6 +536,3 @@ AlphaFold-versus-crystal backbone RMSDs that appear in
 `results/receptor_map.json` (A₁ 1.24 Å over 273 Cα, A₂ₐ 0.47 Å over 285 Cα)
 are a by-product of transferring box centres between structures, **not** an H1
 analysis. Don't present them as one.
-#   x a n t h i n e - p o s e - c o n s e r v a t i o n - A 1 - A 2 A 
- 
- 
